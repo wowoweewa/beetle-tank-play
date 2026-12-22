@@ -26,7 +26,7 @@ a { color: inherit; text-underline-offset: 0.2em; }
 .first .wrap { display: grid; grid-template-columns: minmax(0, 4.7fr) minmax(0, 8fr); gap: clamp(28px, 4vw, 60px); align-items: center; }
 .field { position: absolute; left: 0; bottom: 0; width: 100%; height: max(37.5vw, 300px); object-fit: cover; object-position: 50% 100%; }
 .name { width: min(107%, 520px); margin: -18px 0 -18px -18px; }
-.lead { margin-top: 1.2rem; font-size: clamp(1.25rem, 1rem + 0.8vw, 1.5rem); line-height: 1.36; max-width: 28ch; text-wrap: balance; }
+.lead { margin-top: 1.2rem; font-size: clamp(1.25rem, 1rem + 0.8vw, 1.5rem); line-height: 1.36; width: fit-content; max-width: 28ch; text-wrap: balance; background: rgba(11, 23, 51, 0.72); box-shadow: 0 0 14px 10px rgba(11, 23, 51, 0.72); }
 .first .play { margin-top: 1.6rem; font-size: clamp(1.75rem, 1.2rem + 1.5vw, 2.25rem); }
 .free { margin-top: 1.2rem; color: var(--soft); }
 .film img, .film video { width: 100%; aspect-ratio: 16 / 9; border-radius: 16px; background: var(--card); object-fit: cover; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.14), 0 24px 60px rgba(0, 0, 0, 0.55); }

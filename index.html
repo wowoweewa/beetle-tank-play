@@ -22,7 +22,7 @@
 <meta name="twitter:description" content="A single-player strategy game in your browser. Spawn an army of tanks, outsmart the enemy and win by destroying their HQ. Free, with no sign-up.">
 <meta name="twitter:image" content="https://wowoweewa.github.io/beetle-tank-play/share.jpg">
 <meta name="twitter:image:alt" content="The words Beetle Tank in a night sky. Orange and purple toy tanks face each other in the snow, each side before its castle, with a snowman between them.">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoGame","name":"Beetle Tank","description":"A single-player strategy game in your browser. Spawn an army of tanks, outsmart the enemy and win by destroying their HQ. Free, with no sign-up.","url":"https://wowoweewa.github.io/beetle-tank-play/","image":"https://wowoweewa.github.io/beetle-tank-play/share.jpg","genre":["Strategy","Real-time strategy","Casual"],"gamePlatform":"Web browser","applicationCategory":"Game","playMode":"https://schema.org/SinglePlayer","operatingSystem":"Any","inLanguage":"en","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://wowoweewa.github.io/beetle-tank-play/"}},{"@type":"VideoObject","name":"How to play Beetle Tank","description":"How to play Beetle Tank: raise an army, choose your tanks, send them across and bring down the enemy HQ.","thumbnailUrl":"https://wowoweewa.github.io/beetle-tank-play/howto-poster.jpg","contentUrl":"https://wowoweewa.github.io/beetle-tank-play/howto.mp4","uploadDate":"2026-12-22T13:12:51-06:00","duration":"PT29S","inLanguage":"en"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoGame","name":"Beetle Tank","description":"A single-player strategy game in your browser. Spawn an army of tanks, outsmart the enemy and win by destroying their HQ. Free, with no sign-up.","url":"https://wowoweewa.github.io/beetle-tank-play/","image":"https://wowoweewa.github.io/beetle-tank-play/share.jpg","genre":["Strategy","Real-time strategy","Casual"],"gamePlatform":"Web browser","applicationCategory":"Game","playMode":"https://schema.org/SinglePlayer","operatingSystem":"Any","inLanguage":"en","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://wowoweewa.github.io/beetle-tank-play/"}},{"@type":"VideoObject","name":"How to play Beetle Tank","description":"How to play Beetle Tank: raise an army, choose your tanks, send them across and bring down the enemy HQ.","thumbnailUrl":"https://wowoweewa.github.io/beetle-tank-play/howto-poster.jpg","contentUrl":"https://wowoweewa.github.io/beetle-tank-play/howto.mp4","uploadDate":"2026-12-22T13:55:25-06:00","duration":"PT29S","inLanguage":"en"}]}</script>
 <meta name="theme-color" content="#0b1733">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -48,7 +48,7 @@ a { color: inherit; text-underline-offset: 0.2em; }
 .first .wrap { display: grid; grid-template-columns: minmax(0, 4.7fr) minmax(0, 8fr); gap: clamp(28px, 4vw, 60px); align-items: center; }
 .field { position: absolute; left: 0; bottom: 0; width: 100%; height: max(37.5vw, 300px); object-fit: cover; object-position: 50% 100%; }
 .name { width: min(107%, 520px); margin: -18px 0 -18px -18px; }
-.lead { margin-top: 1.2rem; font-size: clamp(1.25rem, 1rem + 0.8vw, 1.5rem); line-height: 1.36; max-width: 28ch; text-wrap: balance; }
+.lead { margin-top: 1.2rem; font-size: clamp(1.25rem, 1rem + 0.8vw, 1.5rem); line-height: 1.36; width: fit-content; max-width: 28ch; text-wrap: balance; background: rgba(11, 23, 51, 0.72); box-shadow: 0 0 14px 10px rgba(11, 23, 51, 0.72); }
 .first .play { margin-top: 1.6rem; font-size: clamp(1.75rem, 1.2rem + 1.5vw, 2.25rem); }
 .free { margin-top: 1.2rem; color: var(--soft); }
 .film img, .film video { width: 100%; aspect-ratio: 16 / 9; border-radius: 16px; background: var(--card); object-fit: cover; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.14), 0 24px 60px rgba(0, 0, 0, 0.55); }
@@ -134,7 +134,7 @@ footer a { padding-block: 6px; }
 (function () {
   var c = document.querySelector('.snow'), g = c && c.getContext && c.getContext('2d');
   if (!g || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  var DEPTHS = [[14, 2.4, 3.6, 105, 150, 0.95], [34, 1.5, 2.3, 66, 98, 0.85], [52, 0.9, 1.4, 38, 60, 0.7]];
+  var DEPTHS = [[17, 3.1, 4.7, 120, 165, 0.95], [37, 2, 3, 76, 112, 0.88], [46, 1.2, 1.8, 46, 70, 0.75]];
   var W = 0, H = 0, S = 1, flakes = [], dots = null, weak = false, fresh = false, last = 0, slow = 0, top = scrollY;
   function some(a, b) { return a + Math.random() * (b - a); }
   function flake(i) {
@@ -147,7 +147,7 @@ footer a { padding-block: 6px; }
     c.width = Math.round(w * S); c.height = Math.round(h * S);
     flakes.forEach(function (f) { f.x *= w / (W || w); f.y *= h / (H || h); });
     W = w; H = h;
-    var n = Math.round(Math.min(420, W * H / 4800) / (weak ? 2 : 1));
+    var n = Math.round(Math.min(640, W * H / 3300) / (weak ? 2 : 1));
     while (flakes.length < n) flakes.push(flake(flakes.length));
     flakes.length = n;
     fresh = true;

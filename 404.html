@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beetle Tank: page not found</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#eef3fa">
+<style>
+:root { --sky: #b7d0ef; --snow: #eef3fa; --shade: #d5dfed; --ink: #14242e; --soft: #3a4e5f; --play: #c23c16; --play-low: #7f2409; }
+* { box-sizing: border-box; }
+html { background: var(--snow); -webkit-text-size-adjust: 100%; }
+body { margin: 0; font: 500 1.125rem/1.5 Nunito, ui-rounded, "Avenir Next", "Segoe UI", system-ui, sans-serif; color: var(--ink); font-synthesis: none; }
+h1, h2, p, figure, ul { margin: 0; padding: 0; }
+img, video { display: block; max-width: 100%; height: auto; }
+h2 { font-size: clamp(1.75rem, 1.3rem + 1.8vw, 2.75rem); font-weight: 600; line-height: 1.12; letter-spacing: -0.01em; text-wrap: balance; }
+a { color: inherit; text-underline-offset: 0.2em; }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; border-radius: 6px; }
+.wrap { width: min(1200px, 100% - 2 * clamp(20px, 5vw, 64px)); margin-inline: auto; }
+.play { display: inline-block; padding: 0.5em 1.35em 0.55em; border-radius: 0.65em; background: var(--play); color: #fff; font-size: 1.75rem; font-weight: 600; line-height: 1.2; text-decoration: none; box-shadow: 0 6px 0 var(--play-low); touch-action: manipulation; }
+.play:hover { background: #ad3412; }
+.play:active { transform: translateY(4px); box-shadow: 0 2px 0 var(--play-low); }
+.play:focus-visible { outline-offset: 6px; border-radius: 0.65em; }
+.first { position: relative; overflow: hidden; background: linear-gradient(var(--sky) 55%, var(--snow) 92%); }
+.first .wrap { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(28px, 4vw, 64px); align-items: center; padding-top: clamp(28px, 5.5vh, 60px); }
+.name { width: min(107%, 540px); margin: -18px 0 -18px -18px; }
+.lead { margin-top: 1.1rem; font-size: clamp(1.25rem, 1rem + 0.9vw, 1.625rem); line-height: 1.32; max-width: 24ch; }
+.first .play { margin-top: 1.5rem; font-size: clamp(1.75rem, 1.2rem + 1.5vw, 2.25rem); }
+.free { margin-top: 1.15rem; color: var(--soft); }
+.film img, .film video { width: 100%; aspect-ratio: 16 / 9; border-radius: 16px; background: var(--shade); object-fit: cover; }
+.film figcaption { margin-top: 0.6rem; }
+.touch { display: none; }
+@media (pointer: coarse) and (hover: none) { .touch { display: inline; } }
+.field { width: 100%; height: clamp(230px, 37vw, 720px); margin: -16px 0 -4vw; object-fit: cover; object-position: 53% 50%; -webkit-mask: linear-gradient(transparent, #000 20%, #000 58%, transparent 88%); mask: linear-gradient(transparent, #000 20%, #000 58%, transparent 88%); }
+.snow, .snow::before { position: absolute; pointer-events: none; content: ""; }
+.snow { inset: -397px 0 0; z-index: 0; opacity: 0.85; --drop: 397px; animation: fall 21s linear infinite; background-size: 437px 397px;
+  background-image: radial-gradient(circle at 52px 71px, #fff 2px, transparent 3px), radial-gradient(circle at 306px 28px, #fff 1.5px, transparent 2.5px), radial-gradient(circle at 178px 193px, #fff 3px, transparent 4px), radial-gradient(circle at 391px 258px, #fff 2px, transparent 3px), radial-gradient(circle at 97px 338px, #fff 1.5px, transparent 2.5px); }
+.snow::before { inset: -353px 0 0; opacity: 0.55; --drop: 353px; animation: fall 27s linear infinite; background-size: 311px 353px;
+  background-image: radial-gradient(circle at 121px 44px, #fff 1.5px, transparent 2.5px), radial-gradient(circle at 262px 149px, #fff 1px, transparent 2px), radial-gradient(circle at 33px 226px, #fff 2px, transparent 3px), radial-gradient(circle at 204px 307px, #fff 1px, transparent 2px); }
+@keyframes fall { to { transform: translate3d(0, var(--drop), 0); } }
+.away .snow, .away .snow::before { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) { .snow, .snow::before { animation: none; } }
+.part { padding-block: clamp(40px, 6vw, 88px); }
+.part h2 + p { margin-top: 0.6rem; font-size: 1.25rem; max-width: 40ch; }
+.steps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(28px, 4vw, 56px) clamp(20px, 3.5vw, 48px); margin-top: clamp(28px, 4vw, 48px); }
+.steps img { width: 100%; border-radius: 16px; }
+.steps figcaption { margin-top: 0.8rem; font-size: 1.25rem; line-height: 1.4; max-width: 46ch; text-wrap: pretty; }
+kbd { display: inline-block; min-width: 1.7em; padding: 0 0.4em; border-radius: 6px; background: var(--ink); color: #fff; font: inherit; font-weight: 600; text-align: center; }
+.keys { background: var(--shade); }
+table { width: 100%; margin-top: 1.75rem; border-collapse: collapse; }
+th, td { padding: 0.75rem 1rem 0.75rem 0; text-align: left; vertical-align: top; }
+th { font-weight: 600; }
+tr + tr, tbody tr { border-top: 1px solid #a9bacf; }
+thead th { padding-top: 0; }
+.about ul { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem clamp(20px, 3.5vw, 48px); margin-top: 1.5rem; font-size: 1.25rem; line-height: 1.4; }
+.about li { max-width: 46ch; }
+.last { text-align: center; padding-top: 0; }
+.last .play { margin-top: 1.5rem; }
+footer { padding-block: 28px; background: var(--shade); }
+footer .wrap { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+footer a { padding-block: 6px; }
+.page { padding-block: clamp(32px, 6vw, 80px); }
+.page h1 { margin-top: 2rem; font-size: clamp(2rem, 1.5rem + 2vw, 3rem); font-weight: 600; line-height: 1.12; }
+.page h2 { margin-top: 2rem; font-size: 1.5rem; }
+.page p, .page li { max-width: 62ch; }
+.page p { margin-top: 0.6rem; }
+.page .name { width: 270px; margin: -9px 0 -9px -9px; }
+.page .play { margin-top: 1.75rem; }
+@media (max-width: 860px) {
+  .first .wrap { grid-template-columns: minmax(0, 1fr); gap: 24px; padding-top: 24px; justify-items: center; text-align: center; }
+  .name { width: min(96%, 370px); margin: -10px auto; }
+  .lead { margin-top: 0.8rem; margin-inline: auto; }
+  .first .play { margin-top: 1rem; }
+  .free { margin-top: 1rem; font-size: 1rem; }
+  .field { margin-top: -8px; margin-bottom: -20px; }
+}
+@media (max-width: 620px) {
+  .steps, .about ul { grid-template-columns: minmax(0, 1fr); }
+  .film figcaption { font-size: 1rem; }
+  .steps figcaption, .about ul { font-size: 1.125rem; }
+  table { font-size: 1rem; }
+  th, td { padding-right: 0.6rem; overflow-wrap: anywhere; }
+}
+</style>
+</head>
+<body>
+<main class="page wrap">
+  <h1>Beetle Tank</h1>
+  <p>There is no page at this address.</p>
+  <a class="play" id="back" href="./">Go to Beetle Tank</a>
+</main>
+<script>
+// a wrong address may be any number of folders deep: the way back is the site's own first page
+document.getElementById('back').href = location.pathname.indexOf('/beetle-tank-play/') === 0 ? '/beetle-tank-play/' : '/';
+</script>
+</body>
+</html>

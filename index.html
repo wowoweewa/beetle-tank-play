@@ -3,82 +3,66 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Beetle Tank: a free tank battle game in your browser</title>
-<meta name="description" content="A bird's-eye tank battle in the snow. Your drone drops a tank every half second, up to 500. Play free in the browser against the computer.">
+<title>Beetle Tank: a free tank strategy game in your browser</title>
+<meta name="description" content="A single-player strategy game in your browser. Spawn an army of tanks, outsmart the enemy and win by destroying their HQ. Free, with no sign-up.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1, max-snippet:-1">
 <link rel="canonical" href="https://wowoweewa.github.io/beetle-tank-play/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Beetle Tank">
-<meta property="og:title" content="Beetle Tank: a free tank battle game in your browser">
-<meta property="og:description" content="A bird's-eye tank battle in the snow. Your drone drops a tank every half second, up to 500. Play free in the browser against the computer.">
+<meta property="og:title" content="Beetle Tank: a free tank strategy game in your browser">
+<meta property="og:description" content="A single-player strategy game in your browser. Spawn an army of tanks, outsmart the enemy and win by destroying their HQ. Free, with no sign-up.">
 <meta property="og:url" content="https://wowoweewa.github.io/beetle-tank-play/">
 <meta property="og:image" content="https://wowoweewa.github.io/beetle-tank-play/share.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The words Beetle Tank above a line of orange toy tanks in the snow, with snowy trees behind.">
+<meta property="og:image:alt" content="The words Beetle Tank in a night sky. Orange and purple toy tanks face each other in the snow, each side before its castle, with a snowman between them.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Beetle Tank: a free tank battle game in your browser">
-<meta name="twitter:description" content="A bird's-eye tank battle in the snow. Your drone drops a tank every half second, up to 500. Play free in the browser against the computer.">
+<meta name="twitter:title" content="Beetle Tank: a free tank strategy game in your browser">
+<meta name="twitter:description" content="A single-player strategy game in your browser. Spawn an army of tanks, outsmart the enemy and win by destroying their HQ. Free, with no sign-up.">
 <meta name="twitter:image" content="https://wowoweewa.github.io/beetle-tank-play/share.jpg">
-<meta name="twitter:image:alt" content="The words Beetle Tank above a line of orange toy tanks in the snow, with snowy trees behind.">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoGame","name":"Beetle Tank","description":"A bird's-eye tank battle in the snow. Your drone drops a tank every half second, up to 500. Play free in the browser against the computer.","url":"https://wowoweewa.github.io/beetle-tank-play/","image":"https://wowoweewa.github.io/beetle-tank-play/share.jpg","genre":["Strategy","Real-time strategy","Casual"],"gamePlatform":"Web browser","applicationCategory":"Game","playMode":"https://schema.org/SinglePlayer","operatingSystem":"Any","inLanguage":"en","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://wowoweewa.github.io/beetle-tank-play/"}},{"@type":"VideoObject","name":"How to play Beetle Tank","description":"How to play Beetle Tank: raise an army, choose your tanks, send them across and bring down the enemy HQ.","thumbnailUrl":"https://wowoweewa.github.io/beetle-tank-play/howto-poster.jpg","contentUrl":"https://wowoweewa.github.io/beetle-tank-play/howto.mp4","uploadDate":"2026-12-21T21:44:34-06:00","duration":"PT29S","inLanguage":"en"}]}</script>
-<meta name="theme-color" content="#b7d0ef">
+<meta name="twitter:image:alt" content="The words Beetle Tank in a night sky. Orange and purple toy tanks face each other in the snow, each side before its castle, with a snowman between them.">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoGame","name":"Beetle Tank","description":"A single-player strategy game in your browser. Spawn an army of tanks, outsmart the enemy and win by destroying their HQ. Free, with no sign-up.","url":"https://wowoweewa.github.io/beetle-tank-play/","image":"https://wowoweewa.github.io/beetle-tank-play/share.jpg","genre":["Strategy","Real-time strategy","Casual"],"gamePlatform":"Web browser","applicationCategory":"Game","playMode":"https://schema.org/SinglePlayer","operatingSystem":"Any","inLanguage":"en","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://wowoweewa.github.io/beetle-tank-play/"}},{"@type":"VideoObject","name":"How to play Beetle Tank","description":"How to play Beetle Tank: raise an army, choose your tanks, send them across and bring down the enemy HQ.","thumbnailUrl":"https://wowoweewa.github.io/beetle-tank-play/howto-poster.jpg","contentUrl":"https://wowoweewa.github.io/beetle-tank-play/howto.mp4","uploadDate":"2026-12-22T13:12:51-06:00","duration":"PT29S","inLanguage":"en"}]}</script>
+<meta name="theme-color" content="#0b1733">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="preload" href="nunito.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face { font-family: Nunito; src: url(nunito.woff2) format('woff2'); font-weight: 500 600; font-display: swap; }
-:root { --sky: #b7d0ef; --snow: #eef3fa; --shade: #d5dfed; --ink: #14242e; --soft: #3a4e5f; --play: #c23c16; --play-low: #7f2409; }
+:root { --night: #0b1733; --card: #132247; --line: #2c3f68; --snow: #f3f7fd; --soft: #b9c7dc; --play: #cf4318; --play-low: #7d2409; }
 * { box-sizing: border-box; }
-html { background: var(--snow); -webkit-text-size-adjust: 100%; }
-body { margin: 0; font: 500 1.125rem/1.5 Nunito, ui-rounded, "Avenir Next", "Segoe UI", system-ui, sans-serif; color: var(--ink); font-synthesis: none; }
-h1, h2, p, figure, ul { margin: 0; padding: 0; }
+html { background: var(--night); color-scheme: dark; -webkit-text-size-adjust: 100%; }
+body { margin: 0; font: 500 1.125rem/1.5 Nunito, ui-rounded, "Avenir Next", "Segoe UI", system-ui, sans-serif; color: var(--snow); font-synthesis: none; }
+h1, h2, p, ul { margin: 0; padding: 0; }
 img, video { display: block; max-width: 100%; height: auto; }
-h2 { font-size: clamp(1.75rem, 1.3rem + 1.8vw, 2.75rem); font-weight: 600; line-height: 1.12; letter-spacing: -0.01em; text-wrap: balance; }
+h2 { font-size: clamp(1.75rem, 1.3rem + 1.8vw, 2.5rem); font-weight: 600; line-height: 1.12; letter-spacing: -0.01em; text-wrap: balance; }
 a { color: inherit; text-underline-offset: 0.2em; }
-:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; border-radius: 6px; }
-.wrap { width: min(1200px, 100% - 2 * clamp(20px, 5vw, 64px)); margin-inline: auto; }
-.play { display: inline-block; padding: 0.5em 1.35em 0.55em; border-radius: 0.65em; background: var(--play); color: #fff; font-size: 1.75rem; font-weight: 600; line-height: 1.2; text-decoration: none; box-shadow: 0 6px 0 var(--play-low); touch-action: manipulation; }
-.play:hover { background: #ad3412; }
+:focus-visible { outline: 3px solid var(--snow); outline-offset: 4px; border-radius: 6px; }
+.wrap { position: relative; z-index: 2; width: min(1360px, 100% - 2 * clamp(20px, 5vw, 64px)); margin-inline: auto; }
+.play { display: inline-block; padding: 0.42em 1.5em 0.5em; border-radius: 0.65em; background: var(--play); color: #fff; font-size: 1.75rem; font-weight: 600; line-height: 1.15; text-align: center; text-decoration: none; box-shadow: 0 6px 0 var(--play-low); touch-action: manipulation; }
+.play small { display: block; font-size: 1rem; font-weight: 500; line-height: 1.3; }
+.play:hover { background: #bb3a12; }
 .play:active { transform: translateY(4px); box-shadow: 0 2px 0 var(--play-low); }
 .play:focus-visible { outline-offset: 6px; border-radius: 0.65em; }
-.first { position: relative; overflow: hidden; background: linear-gradient(var(--sky) 55%, var(--snow) 92%); }
-.first .wrap { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(28px, 4vw, 64px); align-items: center; padding-top: clamp(28px, 5.5vh, 60px); }
-.name { width: min(107%, 540px); margin: -18px 0 -18px -18px; }
-.lead { margin-top: 1.1rem; font-size: clamp(1.25rem, 1rem + 0.9vw, 1.625rem); line-height: 1.32; max-width: 24ch; }
-.first .play { margin-top: 1.5rem; font-size: clamp(1.75rem, 1.2rem + 1.5vw, 2.25rem); }
-.free { margin-top: 1.15rem; color: var(--soft); }
-.film img, .film video { width: 100%; aspect-ratio: 16 / 9; border-radius: 16px; background: var(--shade); object-fit: cover; }
-.film figcaption { margin-top: 0.6rem; }
-.touch { display: none; }
-@media (pointer: coarse) and (hover: none) { .touch { display: inline; } }
-.field { width: 100%; height: clamp(230px, 37vw, 720px); margin: -16px 0 -4vw; object-fit: cover; object-position: 53% 50%; -webkit-mask: linear-gradient(transparent, #000 20%, #000 58%, transparent 88%); mask: linear-gradient(transparent, #000 20%, #000 58%, transparent 88%); }
-.snow, .snow::before { position: absolute; pointer-events: none; content: ""; }
-.snow { inset: -397px 0 0; z-index: 0; opacity: 0.85; --drop: 397px; animation: fall 21s linear infinite; background-size: 437px 397px;
-  background-image: radial-gradient(circle at 52px 71px, #fff 2px, transparent 3px), radial-gradient(circle at 306px 28px, #fff 1.5px, transparent 2.5px), radial-gradient(circle at 178px 193px, #fff 3px, transparent 4px), radial-gradient(circle at 391px 258px, #fff 2px, transparent 3px), radial-gradient(circle at 97px 338px, #fff 1.5px, transparent 2.5px); }
-.snow::before { inset: -353px 0 0; opacity: 0.55; --drop: 353px; animation: fall 27s linear infinite; background-size: 311px 353px;
-  background-image: radial-gradient(circle at 121px 44px, #fff 1.5px, transparent 2.5px), radial-gradient(circle at 262px 149px, #fff 1px, transparent 2px), radial-gradient(circle at 33px 226px, #fff 2px, transparent 3px), radial-gradient(circle at 204px 307px, #fff 1px, transparent 2px); }
-@keyframes fall { to { transform: translate3d(0, var(--drop), 0); } }
-.away .snow, .away .snow::before { animation-play-state: paused; }
-@media (prefers-reduced-motion: reduce) { .snow, .snow::before { animation: none; } }
-.part { padding-block: clamp(40px, 6vw, 88px); }
-.part h2 + p { margin-top: 0.6rem; font-size: 1.25rem; max-width: 40ch; }
-.steps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(28px, 4vw, 56px) clamp(20px, 3.5vw, 48px); margin-top: clamp(28px, 4vw, 48px); }
-.steps img { width: 100%; border-radius: 16px; }
-.steps figcaption { margin-top: 0.8rem; font-size: 1.25rem; line-height: 1.4; max-width: 46ch; text-wrap: pretty; }
-kbd { display: inline-block; min-width: 1.7em; padding: 0 0.4em; border-radius: 6px; background: var(--ink); color: #fff; font: inherit; font-weight: 600; text-align: center; }
-.keys { background: var(--shade); }
-table { width: 100%; margin-top: 1.75rem; border-collapse: collapse; }
+.first { position: relative; overflow: hidden; min-height: min(100svh, 72vw); padding: clamp(24px, 4.6svh, 72px) 0 clamp(200px, 24.5vw, 640px); }
+.first .wrap { display: grid; grid-template-columns: minmax(0, 4.7fr) minmax(0, 8fr); gap: clamp(28px, 4vw, 60px); align-items: center; }
+.field { position: absolute; left: 0; bottom: 0; width: 100%; height: max(37.5vw, 300px); object-fit: cover; object-position: 50% 100%; }
+.name { width: min(107%, 520px); margin: -18px 0 -18px -18px; }
+.lead { margin-top: 1.2rem; font-size: clamp(1.25rem, 1rem + 0.8vw, 1.5rem); line-height: 1.36; max-width: 28ch; text-wrap: balance; }
+.first .play { margin-top: 1.6rem; font-size: clamp(1.75rem, 1.2rem + 1.5vw, 2.25rem); }
+.free { margin-top: 1.2rem; color: var(--soft); }
+.film img, .film video { width: 100%; aspect-ratio: 16 / 9; border-radius: 16px; background: var(--card); object-fit: cover; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.14), 0 24px 60px rgba(0, 0, 0, 0.55); }
+.snow { position: fixed; inset: 0; z-index: 1; width: 100%; height: 100%; pointer-events: none; }
+.part { max-width: 1040px; padding-block: clamp(24px, 4vw, 56px) clamp(40px, 6vw, 80px); }
+.card { padding: clamp(20px, 3.4vw, 40px) clamp(18px, 3.6vw, 44px) clamp(10px, 1.6vw, 20px); border-radius: 20px; background: var(--card); }
+kbd { display: inline-block; min-width: 1.7em; padding: 0 0.4em; border-radius: 6px; background: var(--snow); color: var(--night); font: inherit; font-weight: 600; text-align: center; }
+table { width: 100%; margin-top: 1.5rem; border-collapse: collapse; }
 th, td { padding: 0.75rem 1rem 0.75rem 0; text-align: left; vertical-align: top; }
 th { font-weight: 600; }
-tr + tr, tbody tr { border-top: 1px solid #a9bacf; }
-thead th { padding-top: 0; }
-.about ul { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem clamp(20px, 3.5vw, 48px); margin-top: 1.5rem; font-size: 1.25rem; line-height: 1.4; }
-.about li { max-width: 46ch; }
-.last { text-align: center; padding-top: 0; }
-.last .play { margin-top: 1.5rem; }
-footer { padding-block: 28px; background: var(--shade); }
+thead th { padding-top: 0; color: var(--soft); font-weight: 500; }
+tbody tr { border-top: 1px solid var(--line); }
+.last { margin-top: clamp(32px, 4vw, 56px); text-align: center; }
+footer { padding-block: 24px; border-top: 1px solid var(--line); color: var(--soft); }
 footer .wrap { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
 footer a { padding-block: 6px; }
 .page { padding-block: clamp(32px, 6vw, 80px); }
@@ -88,18 +72,20 @@ footer a { padding-block: 6px; }
 .page p { margin-top: 0.6rem; }
 .page .name { width: 270px; margin: -9px 0 -9px -9px; }
 .page .play { margin-top: 1.75rem; }
+@media (min-width: 1900px) {
+  .first .wrap { width: min(clamp(1360px, 66vw, 1760px), 100% - 128px); }
+  .name { width: min(107%, 640px); }
+  .lead { font-size: 1.75rem; }
+}
 @media (max-width: 860px) {
-  .first .wrap { grid-template-columns: minmax(0, 1fr); gap: 24px; padding-top: 24px; justify-items: center; text-align: center; }
+  .first { min-height: 0; padding-top: 24px; padding-bottom: 236px; }
+  .first .wrap { grid-template-columns: minmax(0, 1fr); gap: 28px; justify-items: center; text-align: center; }
   .name { width: min(96%, 370px); margin: -10px auto; }
-  .lead { margin-top: 0.8rem; margin-inline: auto; }
-  .first .play { margin-top: 1rem; }
-  .free { margin-top: 1rem; font-size: 1rem; }
-  .field { margin-top: -8px; margin-bottom: -20px; }
+  .lead { margin-top: 0.9rem; margin-inline: auto; }
+  .first .play { margin-top: 1.1rem; }
+  .free { margin-top: 1.1rem; font-size: 1rem; }
 }
 @media (max-width: 620px) {
-  .steps, .about ul { grid-template-columns: minmax(0, 1fr); }
-  .film figcaption { font-size: 1rem; }
-  .steps figcaption, .about ul { font-size: 1.125rem; }
   table { font-size: 1rem; }
   th, td { padding-right: 0.6rem; overflow-wrap: anywhere; }
 }
@@ -108,75 +94,93 @@ footer a { padding-block: 6px; }
 <body>
 <main>
 <section class="first">
-  <div class="snow"></div>
+  <img class="field" src="night-1920.webp" srcset="night-1920.webp 1920w, night-2560.webp 2560w, night-3840.webp 3840w" sizes="max(100vw, 800px)" width="3840" height="1440" alt="At night in the snow, orange toy tanks and purple toy tanks face each other across a snowman, each side before its castle, with lit Christmas trees behind.">
   <div class="wrap">
     <div>
       <h1><img class="name" src="name.webp" width="1000" height="208" alt="Beetle Tank"></h1>
-      <p class="lead">Raise an army of toy tanks in the snow and bring down the enemy HQ.</p>
-      <a class="play" href="play/">Play free</a>
-      <p class="free">In your browser. No sign-up, no download.</p>
+      <p class="lead">A single-player strategy game. Spawn an army of tanks, outsmart the enemy and win by destroying their HQ.</p>
+      <a class="play" href="play/">Play now<small>(free)</small></a>
+      <p class="free">Browser only. No sign-up, no download.</p>
     </div>
-    <figure class="film">
+    <div class="film">
       <video src="howto.mp4" poster="howto-poster.jpg" width="1280" height="720" muted loop playsinline controls preload="none" aria-label="How to play Beetle Tank: raise an army, choose your tanks, send them across and bring down the enemy HQ."></video>
-      <figcaption>How to play: grow your army, send it across, bring down the enemy HQ.<span class="touch"> On a touch screen, hold a finger to move or attack, and tap Siege to dig in.</span></figcaption>
-    </figure>
+    </div>
   </div>
-  <img class="field" src="field.webp" width="1920" height="640" alt="Six toy tanks, each a different colour, in the snow in front of a small castle with a flag.">
 </section>
 
 <section class="part wrap">
-  <h2>The last HQ standing wins</h2>
-  <p>Break theirs before they break yours.</p>
-  <div class="steps">
-    <figure><img src="how-1.webp" width="800" height="534" loading="lazy" alt="A drone flying over the snow, setting down orange tanks one after another."><figcaption>Your drone drops a new tank every half second.</figcaption></figure>
-    <figure><img src="how-2.webp" width="800" height="534" loading="lazy" alt="A box drawn with the mouse around an army of orange tanks and its drone."><figcaption>Drag a box around your tanks to choose them.</figcaption></figure>
-    <figure><img src="how-3.webp" width="800" height="534" loading="lazy" alt="A red ring over a purple enemy tank, and the chosen orange tanks, each in a white ring, driving at it."><figcaption>Right-click to send them or to attack. On a touch screen, hold a finger.</figcaption></figure>
-    <figure><img src="how-4.webp" width="800" height="534" loading="lazy" alt="An arc of orange tanks dug in on spread legs, their shells flying together at the purple HQ."><figcaption>Press <kbd>S</kbd> or Siege to dig in: longer reach, harder hits, no moving.</figcaption></figure>
+  <div class="card">
+  <h2>Controls</h2>
+  <table>
+    <thead><tr><th scope="col">To do this</th><th scope="col">Mouse and keys</th><th scope="col">Phone or tablet</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Choose tanks</th><td>Drag a box</td><td>Drag a box</td></tr>
+      <tr><th scope="row">Choose all in view</th><td>Double-click a tank</td><td>Double-tap a tank</td></tr>
+      <tr><th scope="row">Move</th><td>Right-click the ground</td><td>Hold a finger on the ground</td></tr>
+      <tr><th scope="row">Attack</th><td>Right-click an enemy</td><td>Hold a finger on an enemy</td></tr>
+      <tr><th scope="row">Dig in, or pack up</th><td><kbd>S</kbd></td><td>Tap Siege or Pack up</td></tr>
+      <tr><th scope="row">Move your drone</th><td>Click it, then right-click</td><td>Tap it, then hold a finger</td></tr>
+      <tr><th scope="row">Look around</th><td>Screen edge or arrow keys</td><td>Drag two fingers</td></tr>
+      <tr><th scope="row">Zoom</th><td>Mouse wheel or pinch</td><td>Pinch</td></tr>
+    </tbody>
+  </table>
   </div>
-</section>
-
-<section class="keys">
-  <div class="part wrap">
-    <h2>Controls</h2>
-    <table>
-      <thead><tr><th scope="col">To do this</th><th scope="col">Mouse and keys</th><th scope="col">Phone or tablet</th></tr></thead>
-      <tbody>
-        <tr><th scope="row">Choose tanks</th><td>Drag a box</td><td>Drag a box</td></tr>
-        <tr><th scope="row">Choose all in view</th><td>Double-click a tank</td><td>Double-tap a tank</td></tr>
-        <tr><th scope="row">Move</th><td>Right-click the ground</td><td>Hold a finger on the ground</td></tr>
-        <tr><th scope="row">Attack</th><td>Right-click an enemy</td><td>Hold a finger on an enemy</td></tr>
-        <tr><th scope="row">Dig in, or pack up</th><td><kbd>S</kbd></td><td>Tap Siege or Pack up</td></tr>
-        <tr><th scope="row">Move your drone</th><td>Click it, then right-click</td><td>Tap it, then hold a finger</td></tr>
-        <tr><th scope="row">Look around</th><td>Screen edge or arrow keys</td><td>Drag two fingers</td></tr>
-        <tr><th scope="row">Zoom</th><td>Mouse wheel or pinch</td><td>Pinch</td></tr>
-      </tbody>
-    </table>
-  </div>
-</section>
-
-<section class="part wrap about">
-  <h2>What you are playing</h2>
-  <ul>
-    <li>A battle against the computer, on Easy, Normal or Hard.</li>
-    <li>One against one, with up to 500 tanks each.</li>
-    <li>Three against three: two computer allies, up to 300 tanks each.</li>
-    <li>A public chat, to talk with whoever is playing.</li>
-    <li>A game for a computer, a tablet or a phone.</li>
-    <li>Free, with no account and no ads.</li>
-  </ul>
-</section>
-
-<section class="part wrap last">
-  <h2>Your drone is waiting</h2>
-  <a class="play" href="play/">Play free</a>
+  <p class="last"><a class="play" href="play/">Play now<small>(free)</small></a></p>
 </section>
 </main>
 <footer><div class="wrap"><span>Beetle Tank</span><a href="privacy/">Privacy</a></div></footer>
+<canvas class="snow" aria-hidden="true"></canvas>
+<script>
+(function () {
+  var c = document.querySelector('.snow'), g = c && c.getContext && c.getContext('2d');
+  if (!g || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var DEPTHS = [[14, 2.4, 3.6, 105, 150, 0.95], [34, 1.5, 2.3, 66, 98, 0.85], [52, 0.9, 1.4, 38, 60, 0.7]];
+  var W = 0, H = 0, S = 1, flakes = [], dots = null, weak = false, fresh = false, last = 0, slow = 0, top = scrollY;
+  function some(a, b) { return a + Math.random() * (b - a); }
+  function flake(i) {
+    var n = i * 37 % 100, k = n < DEPTHS[0][0] ? 0 : n < DEPTHS[0][0] + DEPTHS[1][0] ? 1 : 2, D = DEPTHS[k];
+    return { x: Math.random() * W, y: Math.random() * H, k: k, r: some(D[1], D[2]), v: some(D[3], D[4]), a: some(0.7, 1) * D[5], p: some(0, 6.3), w: some(0.5, 1.3), s: some(6, 20) / (k + 1) };
+  }
+  function size() {
+    var w = innerWidth, h = innerHeight;
+    S = weak ? 1 : Math.min(devicePixelRatio || 1, 2);
+    c.width = Math.round(w * S); c.height = Math.round(h * S);
+    flakes.forEach(function (f) { f.x *= w / (W || w); f.y *= h / (H || h); });
+    W = w; H = h;
+    var n = Math.round(Math.min(420, W * H / 4800) / (weak ? 2 : 1));
+    while (flakes.length < n) flakes.push(flake(flakes.length));
+    flakes.length = n;
+    fresh = true;
+  }
+  (function () { var o = document.createElement('canvas'), q = o.getContext('2d'); o.width = o.height = 32; var e = q.createRadialGradient(16, 16, 0, 16, 16, 15); e.addColorStop(0, '#fff'); e.addColorStop(0.62, '#fff'); e.addColorStop(1, 'rgba(255,255,255,0)'); q.fillStyle = e; q.fillRect(0, 0, 32, 32); dots = o; })();
+  function draw(t) {
+    var dt = (t - last) / 1000;
+    if (dt < 0.013 && last && !fresh) { requestAnimationFrame(draw); return; }
+    last = t;
+    if (dt > 0.045 && dt < 0.5) slow += dt; else slow = Math.max(0, slow - dt / 2);
+    if (slow > 1.5) { if (weak) { c.remove(); return; } weak = true; slow = 0; size(); }
+    dt = Math.min(dt, 0.1);
+    var moved = scrollY - top, wind = 10 + 9 * Math.sin(t / 5300) + 5 * Math.sin(t / 1900);
+    top = scrollY; fresh = false;
+    g.clearRect(0, 0, c.width, c.height);
+    for (var i = 0; i < flakes.length; i++) {
+      var f = flakes[i], near = 1 / (f.k + 1);
+      f.y += f.v * dt - moved * (0.35 + 0.5 * near);
+      f.x += wind * (0.5 + near) * dt;
+      var x = f.x + f.s * Math.sin(t / 1000 * f.w + f.p), r = f.r;
+      if (f.y > H + 4) { f.y -= H + 8; f.x = Math.random() * W; } else if (f.y < -4) f.y += H + 8;
+      if (x > W + 4) f.x -= W + 8;
+      g.globalAlpha = f.a;
+      g.drawImage(dots, (x - r) * S, (f.y - r) * S, r * 2 * S, r * 2 * S);
+    }
+    requestAnimationFrame(draw);
+  }
+  size(); addEventListener('resize', size); requestAnimationFrame(draw);
+})();
+</script>
 <script>
 (function () {
   var d = document, c = navigator.connection;
-  // the snow stands still while nobody looks
-  d.addEventListener('visibilitychange', function () { d.documentElement.classList.toggle('away', d.hidden); });
   // a connection that is slow or asks to save data: nothing big is fetched before a press
   var spare = c && (c.saveData || /2g/.test(c.effectiveType || ''));
   // the film plays while it is on screen, muted; for someone who asked for less motion it waits for a press

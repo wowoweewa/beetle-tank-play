@@ -1,5 +1,5 @@
 // Beetle Tank's worker (made by web/build-web.js): keeps the game for playing with no network.
-const CACHE = 'beetle-tank-play-0c817dc7513f', FILES = ['./', 'manifest.webmanifest', '../icon-180.png', '../icon-192.png'];
+const CACHE = 'beetle-tank-play-1fd9bb5c3407', FILES = ['./', 'manifest.webmanifest', '../icon-180.png', '../icon-192.png'];
 const KEPT = FILES.map(f => new URL(f, location).pathname);
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith('beetle-tank-play-') && k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
